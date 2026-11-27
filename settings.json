@@ -1,8 +1,8 @@
 {
-  "name": "AFK Bot",
+  "name": "DK gamer",
   "bot-account": {
     "username": "Slobot00",
-    "password": "",
+    "password": "33",
     "type": "offline"
   },
   "server": {
@@ -13,9 +13,9 @@
   },
   "position": {
     "enabled": true,
-    "x": 0,
-    "y": 100,
-    "z": 0
+    "x": 100,
+    "y": 70,
+    "z": 100,
   },
   "utils": {
     "auto-auth": {
